@@ -21,4 +21,4 @@ English · [Русский](README.ru.md)
 ![Math](docs/screenshot-math.png)
 
 
-<img width="1024" height="1024" alt="icon" src="https://github.com/user-attachments/assets/2d893fe5-ff04-401a-9cf6-8976aa213346" />
+
